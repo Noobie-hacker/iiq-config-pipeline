@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE Rule PUBLIC "sailpoint.dtd" "sailpoint.dtd">
+<Rule name="Custom - SSB Round Trip Test" type="Validation">
+  <Source>
+    log.warn("SSB round trip test rule executed successfully");
+    return true;
+  </Source>
+</Rule>

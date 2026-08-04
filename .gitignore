@@ -1,0 +1,4 @@
+build/
+base/ga/*.zip
+base/efix/
+*.log
